@@ -1,0 +1,30 @@
+# YouTube Clone – HTML & CSS
+
+## About the Project
+This is a YouTube homepage clone developed using HTML and CSS as part of my frontend development learning journey.
+
+## Technologies Used
+- HTML5
+- CSS3
+
+## Project Structure
+- channel – Channel-related assets
+- pictures – Image assets
+- styles – CSS stylesheets
+- thumbnails – Video thumbnail images
+
+## Features
+- YouTube-inspired homepage layout
+- Navigation and sidebar
+- Video thumbnails
+- Channel icons
+- Responsive styling (if implemented)
+
+## What I Learned
+- HTML structure and semantic elements
+- CSS styling and layouts
+- Flexbox and positioning
+- Working with images and icons
+
+## Author
+Created as part of my HTML and CSS learning journey.

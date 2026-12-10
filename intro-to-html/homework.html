@@ -1,0 +1,491 @@
+<html>
+    <head>
+        <title>Homework</title>
+        <style>
+            .search-bar{
+                font-size: 16px;
+                padding: 10px;
+                border-radius:8px;
+                 border: 1px solid lightgray;
+                cursor: pointer;
+            }
+            .search{
+                font-size:16px;
+                padding:10px;
+                width:400px;
+                border:none;
+                box-shadow: 2px 4px 8px lightgray;
+                border-radius:20px;
+                cursor: pointer;
+                margin-top:20px;
+                border: 1px;
+                padding:10px;
+               padding-left:16px;
+                display:block;
+                margin-bottom:20px;
+                
+               
+            }
+            .Email{
+                font-size:16px;
+                color:rgb(99, 99, 103);
+                margin-bottom:5px;
+                font-size:16px;
+                
+
+                
+            
+                
+            }
+            .box{
+                width:320px;
+                height:30px;
+                border:1px solid rgb(11, 11, 11);
+                border-radius:3px;
+                margin-top:0px;
+                margin-bottom:10px;
+                
+            }
+            .linkdin{
+                font-size:14px;
+                color:rgb(99, 99, 103);
+                margin-top:8px;
+
+            }
+            .agree-button{
+                background-color:rgb(6, 108, 197);
+                color:white;
+                border:none;
+                padding:10px 20px;
+                border-radius:5px;
+                cursor: pointer;
+                width:320px;
+                border-radius:20px;
+                
+               
+            }
+             .cat-box{   
+                    box-shadow: 0px 0px 6px rgb(0,0,0,0.3);
+                    padding-top:12px;
+                    padding-bottom:12px;
+                    padding-left:12px;
+                    padding-right:12px;
+                    width:350px;
+                    border-radius:6px;
+
+                }
+            .cat{
+                width:50px;
+                height:50;
+                padding-top:10px;
+                border-radius:25px;
+                object-fit:cover;
+                margin-right:5px;
+                vertical-align: middle;
+            }
+            .discription{
+                font-size:16px;
+                color:rgb(99, 99, 103);
+                margin-top:10px;
+                vertical-align: middle;
+                margin-left:0px;
+                border:none;
+                
+
+               
+            }
+            .tweet-button{
+               background-color:rgb(37, 130, 216);
+               color:white;
+                border:none;
+                font-weight:bold;
+                border-radius:20px;
+                padding-top: 10px;
+                padding-bottom:10px;
+                padding-left:20px;
+                padding-right:20px;
+                cursor: pointer;
+                vertical-align: middle;
+            }
+            .searching{
+
+                display:block;
+                margin-bottom:5px;
+                color:lightgray;
+                border:1px solid lightgray;
+            }
+            .text-dis{
+                display:inline-block;
+                vertical-align: middle;
+                width:200px;
+            }
+                .google{
+                    width:200px;
+                    
+                    display:block;
+                    margin-left:80px;
+                    margin-bottom:10px;
+                    
+                    
+                }
+                .name{
+                    background-color:white;
+                    border:1px solid lightgray;
+                    color:rgb(86, 84, 84);
+                    padding-top: 10px;
+                    padding-bottom:10px;
+                   padding-left:10px;
+                    text-align:left;
+                    
+                    width:130px;
+                    border-radius:8px;
+
+                }
+                .email-text{
+                    background-color:white;
+                    border:1px solid lightgray;
+                    color:rgb(86, 84, 84);
+                    margin-top:10px;
+                    display:block;
+                    padding-top: 10px;
+                    padding-bottom:10px;
+                    text-align:left;
+                    width:260px;
+                    border-radius:8px;
+                    text-align:left;
+                    display: block;
+                    padding-left:10px;
+
+                }
+                .sign-button{
+                    background-color:rgb(6, 108, 197);
+                    color:white;
+                    border:none;
+                    padding:10px 20px;
+                    border-radius:5px;
+                    cursor: pointer;
+                    width:260px;
+                    border-radius:8px;
+                    text-align:center;
+                    font-weight: bold;
+                    font-size:16px;
+                }
+                .ride-request{
+                    
+                    font-size:40px;
+                    font-family: arial;
+                    
+                }
+                .pickup{
+                    width:400px;
+                    padding:10px;
+                    border:none;
+                    background-color:rgb(239, 230, 230);
+                    box-shadow: 1px 2px 3px rgb(137, 136, 136);
+                   
+                    margin-top:10px;
+                    display:block;
+                }
+                .request-button{
+                    background-color:black;
+                    color:white;
+                    border:none;
+                    padding:10px 20px;
+                    margin-top:30px;
+                  
+                }
+                .schedule-button{
+                    background-color:lightgray;
+                    color:black;
+                    border:none;
+                    font-weight: bold;
+                   
+                    padding:10px 20px;
+                    margin-top:30px;
+                    margin-left:10px;
+                    margin-bottom:30px;
+                }
+                .square{
+                    width:80px;
+                    height:80px;
+                    background-color:red;
+                    
+                
+                   
+                    
+                }
+                .circle{
+                    width:80px;
+                    height:80px;
+                    background-color:green;
+                    border-radius:50%;
+                   
+
+                }
+                .satisfied{
+                   border:1px solid lightgray;
+                   display:inline-block;
+                   width:300px;
+                   color:black;
+                   height:90px;
+                   padding-left: 10px;;
+
+                    
+                     
+                }
+                .dis{
+                    color:black;
+                    font-size:16px;
+                    font-weight: bold;
+                }
+                .rectangle{
+                    width:300px;
+                    background-color:black;
+                    padding-top:10px;
+                    padding-bottom:5px;
+                    padding-left: 15px;
+                    padding-right: 15px;
+                     
+                    
+                }
+                .youtube-heading{
+                    color:white;
+                    margin-top:0px;
+                    font-size:24px;
+                    font-weight: bold;
+                    font-family: arial;
+                    margin-bottom:0px;
+                    
+                }
+                .youtube-dis{
+                    color:rgb(184, 176, 176);
+                    font-size:12px;
+                    font-family: arial;
+                    padding-top:0px;
+                    padding-left:10px;
+                    
+                }
+                .profile{
+                    width:200px;
+                    box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+                    display:inline-block;
+                    margin-right:10px;
+                }
+                .cat-photo{
+                    width:200px;
+                    height:200px;
+                    object-fit:cover;
+                  
+                    margin-top:0px;
+                    padding-bottom: 0px;
+                    
+                }
+                .names{
+                    font-weight:bold;
+                    margin-left:8px;
+                    margin-bottom:4px;
+                }
+                .mutual-friends{
+                    color:rgb(100,100,100);
+                    margin-left:8px;
+                    margin-bottom:12px;
+                }
+                .Add-friend-button{
+                    background-color:rgb(24,119,242);
+                    border-radius:4px;
+                    color:white;
+                    border:none;
+                    padding-top:10px;
+                    padding-bottom:10px;
+                    padding-right:20px;
+                    padding-left:20px;
+                    font-size:16px;
+                    margin-left:8px;
+                    margin-bottom:10px;
+                    cursor:pointer;
+
+                    
+                    
+
+                }
+                .cats-photo{
+                    width:60px;
+                    height:60px;
+                    border-radius:30px;
+                    display:inline-block;
+                }
+                .profile{
+                    width:300px;
+                    display:inline-block;
+                }
+                .picture{
+                   width:70px;
+                }
+                .information{
+                    display:inline-block;
+                    vertical-align:top;
+                    width:200px;
+                    margin-left:10px;
+                }
+                .author{
+                    font-weight:bold;
+                    font-size:14px;
+                    font-family: arial;
+                    margin-bottom: 2px;
+                    margin-left: 15px;
+                    display:inline-block;
+                   
+
+                }
+                .names,.stats{
+                    font-size:14px;
+                    font-family:  arial;
+                    color:rgb(138, 133, 133);
+                    margin-top:4px;
+                    margin-left: 15px;
+                    margin:0
+                   
+                }
+                .follow-button{
+                    background-color:rgb(24,119,242);
+                    border-radius:4px;
+                    color:white;
+                    border:none;
+                    padding:10px 16px;
+                    font-weight:bold;
+                    cursor:pointer;
+
+                }
+                .follow-button:hover{
+                    background-color:rgb(84, 145, 236);
+                    border-radius:4px;
+                    color:white;
+                    border:none;
+                    
+                    cursor:pointer;
+                
+                }
+                .follow-button:active{
+                   opacity:6px;
+                    
+                    cursor:pointer;
+                
+                }
+                .buttons{
+                    display:inline-block
+                }
+               
+               
+        </style>
+        
+    </head>
+    <body>
+     <input class="search-bar"  type="text"  placeholder="Search">
+     
+     <p class="email">Email</p>  
+     <input class="box" type="text" >
+     <p class="linkdin">By clicking Agree & Join, you agree to the Privacy Policy.</p>
+     <button class="agree-button">Agree & Join</button>
+     <br>
+     <br>
+     <br>
+     <div class="cat-box">
+     <img class="cat" src="cat.jpg">
+     <input class="discription" type="text"placeholder="What's happening?">
+     <button class="tweet-button">Tweet</button>
+     </div>
+     <br>
+     <br>
+     <br>
+
+     <input class="Searching" type="text" placeholder="Name">
+     <input class="Searching" type="text" placeholder="Email">
+     <p class="text-dis">Thanks for chatting with out customer support.Would you like to take our quick survey?</p>
+    
+     <button>Yes</button>
+     <button>No</button>
+     <br>
+
+      <img class="google" src=" thumbnails/google logo.webp">
+      <input class="search"  type="text"  placeholder="Search Google or type a URL">  
+      <input class="name" type="text" placeholder="First name">
+       <input class="name" type="text" placeholder="Last name">
+        <br>
+
+        <input class="email-text" type="text" placeholder="Email or phone">
+        <br>
+        <button class="sign-button">Sign up</button>
+        <p class="ride-request">Request a ride now</p>
+        <input class="pickup" placeholder="Enter pickup location">
+        <input class="pickup" placeholder="Enter destination">
+        <button class="request-button" >Request now</button>
+        <button class="schedule-button">Schedule for later</button>
+        <br>
+        <div class="square"></div>
+        <div class="circle"></div>
+        <br>
+        <div class="satisfied">
+            <p class="dis">Satisfied with our service?</p>
+            <button>Yes</button>
+            <button>No</button>
+
+
+        </div>
+        <br>
+        <br>
+
+        <div class="rectangle">
+            <p class="youtube-heading">Install Youtube Music</p>
+            <p class="youtube-dis">Add YouTube Music To your desktop for quick and easy access</p>
+        </div>
+        <br>
+<br>
+
+
+        <div class="profile">
+            <img class="cat-photo" src="thumbnails/cat.jpg">
+            <p class="names">Oliver</p>
+            <p class="mutual-friends">2 mutual friends</p>
+            <button class="add-friend-button">Add Friend</button>
+        </div>
+          <div class="profile">
+            <img class="cat-photo" src="thumbnails/cat-1.jpg">
+            <p class="names">Mimi</p>
+            <p class="mutual-friends">3 mutual friends</p>
+            <button class="add-friend-button">Add Friend</button>
+        </div>
+          <div class="profile">
+            <img class="cat-photo" src="thumbnails/img-3.jpg">
+            <p class="names">Rex</p>
+            <p class="mutual-friends">4 mutual friends</p>
+            <button class="add-friend-button">Add Friend</button>
+        </div>
+        <br>
+
+        <div class="profile">
+            <div class="picture">
+                <img class="cats-photo" src="thumbnails/cat.jpg">
+            </div>
+                <div class="information">
+                    <p class="author">Oliver</p>
+                    <p class="names"> the cat</p>
+                    <p class="stats"> Popular</p>
+            
+                    
+                </div>
+                <button class="follow-button">Follow</button>
+            
+    
+        
+        
+        
+
+    </body>
+</html>
+
+
+
+
+
+
+

@@ -1,0 +1,354 @@
+.subscribe-button{
+        background-color:rgba(249, 2, 2, 0.832);
+        color:white;
+        border:none;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        border-radius:2px;
+        cursor: pointer;
+        margin-right:8px;
+        transition:opacity 2s;
+        vertical-align:top;
+        vertical-align:bottom;
+        vertical-align:left;
+        vertical-align:right;
+    }
+
+    .subscribe-button:hover{
+        opacity:0.8;
+    }
+    .subscribe-button:active{
+        opacity:0.5;
+    }
+    .join-button{
+        background-color:white;
+        color:blue;
+        border-style:solid;
+        border-width:1px;
+        height:36px;
+        width:60px;
+        border-radius:2px;
+        cursor:pointer;
+        margin-right:8px ;
+        border-color: rgb(0, 0, 255);
+        transition: background-color 1s;
+        vertical-align:top;
+        vertical-align:bottom;
+       
+        vertical-align:left;
+        vertical-align:right;
+      
+    }
+
+    .join-button:hover{
+        background-color:rgb(0, 0, 255);
+        color:white;
+
+    }
+    .join-button:active{
+        opacity:0.5;
+        
+    }
+    .tweet-button{
+        background-color: rgb(21, 122, 223);
+        color: white;
+        border:none;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left:10px;
+        padding-right:10px;
+        border-radius: 20px;
+        font-weight:bold;
+        font-size: 15px;
+        cursor: pointer;
+        margin-left: 8px;
+        transition: background-color 1s;
+        vertical-align:top;
+    }
+    .tweet-button:hover{
+        box-shadow:0px 0px 5px rgba(0,0,0,0.5);
+    }
+    .uber-button{
+        background-color:black;
+        color:white;
+        border:none;
+        border-radius: 20px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+         transition: opacity 1s;    
+         
+
+    }
+    .uber-button:hover{
+        opacity:0.8;
+       
+    }
+    .Amazon-button{
+        background-color: rgb(255, 216, 20);
+        color: black;
+        border:none;
+        border-radius: 15px;
+        height:35px;
+        width: 140px;
+        font-size: medium;
+        cursor:pointer;
+        
+        
+        
+        
+    }
+    .Amazon-button:hover{
+        background-color: rgb(190, 172, 8);
+    }
+    .Github-button{
+        background-color: rgb(46, 164, 79);
+        border:none;
+        height: 35px;
+        width:100px;
+        color: white;
+        font-weight: bold;
+        border-radius: 7px;
+        font-size: medium;
+        box-shadow:0px 0px 5px rgba(0,0,0,0.5);
+    }
+    .Bootstrap-button{
+        background-color: rgb(121, 82, 179);
+        color:white;
+        height:40px;
+        width:100px;
+        border:none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor:pointer;
+        
+       
+
+    }.Bootstrap-button:hover{
+        background-color: rgb(57, 19, 114);
+    }
+    .Download-button{
+        background-color:rgb(255, 255, 255);
+        color: rgba(26, 23, 23, 0.679);
+        border-color: rgb(108,117,125);
+        font-weight: bold;
+        height:40px;
+        width:100px;
+        margin-left: 10px;
+        cursor: pointer;
+    }
+    .download-button:hover{
+        background-color: rgb(111, 115, 120);
+        color:white;
+    }
+    .linkdin-button{
+        background-color: rgb(10, 102, 194);
+        color:white;
+        height:30px;
+        width:210px;
+        border:none;
+        border-radius:15px;
+        font-weight: bold;
+        margin-right:8px;
+        cursor: pointer;
+    }
+    .linkdin-button:hover{
+        background-color: rgb(6, 57, 107);
+        
+    }
+    .Save-button{
+        background-color: white;
+        color:rgb(6, 96, 175);
+       
+        height:30px;
+        width:80px;
+           
+        border-radius: 30px;
+        font-weight: bold;
+        
+        font-size: medium;
+        cursor:pointer;
+    }
+    .save-button:hover{
+        background-color:rgb(201, 201, 223);
+    }
+    .add-to-cart-button{
+        background-color: rgb(255, 216, 20);
+        color: black;
+        border:none;
+        border-radius: 15px;
+        height:35px;
+        width: 140px;
+        font-size: 15px;
+        font-weight: bold;
+        cursor:pointer
+    }
+    .add-to-cart-button:hover{
+        background-color: rgb(190, 172, 8);
+    }
+    .add-to-cart-button:active{
+        opacity:0.5;
+    }
+    .Buy-now-button{
+        background-color: rgb(221, 130, 12);
+        color: black;
+        border:none;
+        border-radius: 15px;
+        height:35px;
+        width: 140px;
+        font-size: 15px;
+        font-weight: bold;
+        margin-left: 8px;
+        cursor: pointer;
+    }
+    .Buy-now-button:hover{
+        background-color: rgb(238, 136, 19);
+    }
+    .Buy-now-button:active{
+        opacity:0.5;
+    }
+    .Amazon-link{
+        color:rgb(0,113,133)
+    }
+    .Amazon-link:hover{
+        color: rgb(212, 130, 8);
+        
+    }
+    .price{
+        color: rgba(10, 120, 33, 0.871);
+    }
+    .back-button{
+        background-color:rgb(245, 239, 239);
+        color: rgb(15, 16, 18);
+        border-color: rgb(151, 154, 156);
+        font-weight: bold;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+        margin-right: 10px;
+        cursor: pointer;
+        
+        
+    }
+    .search-result{
+       
+        color:blueviolet;
+        font-size: 20px;
+        margin-right: 10px;
+        
+    }
+    .next-button{
+        background-color: rgb(208, 207, 203);
+        color: black;
+         padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+        border-color: rgb(213, 219, 223);
+        
+        font-size: 15px;
+        font-weight: bold;
+        cursor:pointer
+    }
+     .stretch-button {
+    background-color: green;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 15px;
+    padding-right: 15px;
+    cursor: pointer;
+    transition: padding-top 1s,
+      padding-bottom 1s,
+      padding-left 1s,
+      padding-right 1s;
+  }
+
+  .stretch-button:hover {
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 36px;
+    padding-right: 36px;
+    
+  }
+  .strectch-button:active{
+    opacity:0.1px;
+  }
+   .shadow-button {
+    background-color: green;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    cursor: pointer;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+  }
+
+  .shadow-button:active {
+    margin-top: 3px;
+    margin-left: 3px;
+    box-shadow: none;
+  }
+  .one-button{
+    background-color: rgb(23, 150, 20);
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    cursor: pointer;
+    transition: background-color 1s;
+  }
+  .one-button:hover{
+    background-color: rgb(14, 110, 28);
+     padding-left: 30px;
+    padding-right: 30px;
+  }
+  .two-button{
+    background-color: rgb(23, 150, 20);
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    cursor: pointer;
+    margin-left: 8px;
+    margin-right: 8px;
+    transition: background-color 1s, padding-left 1s, padding-right 1s;
+  }
+  .two-button:hover{
+    background-color: rgb(14, 110, 28);
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .three-button{
+    background-color: rgb(23, 150, 20);
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    cursor: pointer;
+    transition: background-color 1s, padding-left 1s, padding-right 1s;
+  }
+  .three-button:hover{
+    background-color: rgb(14, 110, 28);
+    padding-left: 30px;
+    padding-right: 30px;
+  }
